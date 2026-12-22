@@ -1,4 +1,6 @@
-[![Ariyan Pujari — Java Application Developer. Spring Boot, REST APIs, and PostgreSQL.](assets/profile-banner.png)](https://ariyanpujari.me/)
+# Ariyan Pujari
+
+**Java Application Developer**
 
 ### [Explore my portfolio → ariyanpujari.me](https://ariyanpujari.me/)
 
@@ -7,9 +9,6 @@ I build Java applications for manufacturing, inventory, and booking workflows, f
 [View résumé](https://ariyanpujari.me/Ariyan-Pujari-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ariyan-pujari-2760b3248)
 
 ## Selected work
-
-<a href="https://ariyanpujari.me/indus-documentor.html"><img src="assets/indus.jpg" width="48%" alt="Indus Documentor inspection-report workspace"></a>
-<a href="https://ariyanpujari.me/cnc-inventory-tracker.html"><img src="assets/cnc.jpg" width="48%" alt="CNC Inventory Tracker consumables dashboard"></a>
 
 ### Indus Documentor
 
