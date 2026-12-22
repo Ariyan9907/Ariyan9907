@@ -1,18 +1,32 @@
-# Ariyan Pujari
+[![Ariyan Pujari — Java Application Developer. Spring Boot, REST APIs, and PostgreSQL.](assets/profile-banner.png)](https://ariyanpujari.me/)
 
-Java application developer building Spring Boot applications for manufacturing, inventory, and booking workflows.
+### [Explore my portfolio → ariyanpujari.me](https://ariyanpujari.me/)
 
-**[Portfolio, demos, and résumé](https://ariyanpujari.me/)**
+I build Java applications for manufacturing, inventory, and booking workflows, from the database and business logic through deployment.
 
-## Featured projects
+[View résumé](https://ariyanpujari.me/Ariyan-Pujari-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ariyan-pujari-2760b3248)
 
-| Project | What I built | Links |
-| --- | --- | --- |
-| **Indus Documentor** | A LAN-hosted application for purchase order extraction, inspection reports, and client dossiers. | [Code](https://github.com/Ariyan9907/indus-documentor) · [Case study](https://ariyanpujari.me/indus-documentor.html) |
-| **CNC Inventory Tracker** | A JavaFX and Spring Boot application for purchase receipts, stock issues, damage tracking, and reports. | [Code](https://github.com/Ariyan9907/cnc-inventory-traker) · [Case study](https://ariyanpujari.me/cnc-inventory-tracker.html) |
-| **PGForYou** | An accommodation booking application with 22 REST API operations and transactional booking and cancellation. | [Code](https://github.com/Ariyan9907/pg-for-you) |
-| **Developer portfolio** | A React and TypeScript site with case studies and application demos. | [Code](https://github.com/Ariyan9907/aryanpujari-portfolio) · [Live site](https://ariyanpujari.me/) |
+## Selected work
 
-**Core stack** · Java, Spring Boot, REST APIs, PostgreSQL, JPA, and JUnit
+<a href="https://ariyanpujari.me/indus-documentor.html"><img src="assets/indus.jpg" width="48%" alt="Indus Documentor inspection-report workspace"></a>
+<a href="https://ariyanpujari.me/cnc-inventory-tracker.html"><img src="assets/cnc.jpg" width="48%" alt="CNC Inventory Tracker consumables dashboard"></a>
 
-[LinkedIn](https://www.linkedin.com/in/ariyan-pujari-2760b3248)
+### Indus Documentor
+
+Built and deployed an internal manufacturing app that extracts data from seven purchase order layouts and assembles inspection documents into client dossiers.
+
+[Watch the demo and read the case study](https://ariyanpujari.me/indus-documentor.html) · [Source code](https://github.com/Ariyan9907/indus-documentor)
+
+### CNC Inventory Tracker
+
+Built a JavaFX and Spring Boot application for purchase receipts, stock issues, damage tracking, and inventory reporting.
+
+[Watch the demo and read the case study](https://ariyanpujari.me/cnc-inventory-tracker.html) · [Source code](https://github.com/Ariyan9907/cnc-inventory-traker)
+
+### PGForYou
+
+Built an accommodation booking app with 22 REST API operations and transactional booking and cancellation.
+
+[Source code](https://github.com/Ariyan9907/pg-for-you)
+
+[Explore my AI side projects](https://ariyanpujari.me/side-projects.html) · [Portfolio source code](https://github.com/Ariyan9907/aryanpujari-portfolio)
